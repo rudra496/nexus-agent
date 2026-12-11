@@ -397,7 +397,7 @@ If you find NexusAgent useful, consider supporting its development:
 <a href="https://x.com/Rudra496"><img src="https://img.shields.io/badge/X-@Rudra496-000000?style=flat&logo=x"/></a>
 <a href="https://rudra496.github.io/site"><img src="https://img.shields.io/badge/Portfolio-rudra496-4FC08D?style=flat&logo=github"/></a>
 <a href="https://dev.to/rudra_sarker"><img src="https://img.shields.io/badge/DEV.to-rudra_sarker-0A0A0A?style=flat&logo=dev.to"/></a>
-<a href="https://www.youtube.com/@rudrasarker9732"><img src="https://img.shields.io/badge/YouTube-@rudrasarker-FF0000?style=flat&logo=youtube"/></a>
+<a href="https://www.youtube.com/@rudrasarker496"><img src="https://img.shields.io/badge/YouTube-@rudrasarker-FF0000?style=flat&logo=youtube"/></a>
 <a href="https://www.instagram.com/rudrasarker/"><img src="https://img.shields.io/badge/Instagram-@rudrasarker-E4405F?style=flat&logo=instagram"/></a>
 <a href="https://www.researchgate.net/profile/Rudra-Sarker-3"><img src="https://img.shields.io/badge/ResearchGate-Rudra_Sarker-00CCBB?style=flat&logo=researchgate"/></a>
 <a href="https://www.facebook.com/rudrasarker130"><img src="https://img.shields.io/badge/Facebook-Rudra_Sarker-1877F2?style=flat&logo=facebook"/></a>
@@ -436,5 +436,5 @@ If you find NexusAgent useful, consider supporting its development:
 - [![GitHub](https://img.shields.io/badge/GitHub-rudra496-181717?logo=github)](https://github.com/rudra496)
 - [![LinkedIn](https://img.shields.io/badge/LinkedIn-rudrasarker-0A66C2?logo=linkedin)](https://www.linkedin.com/in/rudrasarker)
 - [![X/Twitter](https://img.shields.io/badge/X-@Rudra496-000000?logo=x)](https://x.com/Rudra496)
-- [![YouTube](https://img.shields.io/badge/YouTube-@rudrasarker9732-FF0000?logo=youtube)](https://youtube.com/@rudrasarker9732)
+- [![YouTube](https://img.shields.io/badge/YouTube-@rudrasarker496-FF0000?logo=youtube)](https://youtube.com/@rudrasarker496)
 - [![Dev.to](https://img.shields.io/badge/Dev.to-rudra__sarker-000000?logo=devdotto)](https://dev.to/rudra_sarker)

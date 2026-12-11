@@ -12,7 +12,7 @@ We're here to help! Choose the option that best fits your needs.
 
 - **Dev.to:** [dev.to/rudra_sarker](https://dev.to/rudra_sarker)
 - **X / Twitter:** [@Rudra496](https://x.com/Rudra496)
-- **YouTube:** [@rudrasarker9732](https://youtube.com/@rudrasarker9732)
+- **YouTube:** [@rudrasarker496](https://youtube.com/@rudrasarker496)
 
 ## Reporting Bugs
 
